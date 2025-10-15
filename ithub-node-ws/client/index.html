@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WebSocket Chat</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>💬 WebSocket Чат</h1>
+            <div class="status">
+                <span id="status">Подключение...</span>
+                <span id="userCount">0 пользователей</span>
+            </div>
+        </header>
+        <div class="chat-container">
+            <div id="messages" class="messages"></div>
+            <div class="input-area">
+                <input type="text" id="messageInput" placeholder="Введите сообщение..." maxlength="500">
+                <button id="sendButton" type="button">Отправить</button>
+            </div>
+        </div>
+        <div class="info">
+            <p>Простой чат на WebSocket. Подключитесь и начните общаться!</p>
+        </div>
+    </div>
+    <script src="client.js"></script>
+</body>
+</html>
